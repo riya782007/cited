@@ -1,5 +1,5 @@
 {
-  "regions": ["bom1"],
+  "regions": ["sin1"],
   "installCommand": "npm install",
   "buildCommand": "npx prisma generate && npx react-router build"
 }
